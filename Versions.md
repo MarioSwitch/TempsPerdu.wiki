@@ -1,3 +1,6 @@
+## Versions β (bêta)
+**2.β1** : Système de sauvegarde + langue anglaise
+
 ## Versions α (alpha)
 **2.α4** : Ajout des images + quelques corrections
 

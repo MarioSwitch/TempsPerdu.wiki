@@ -1,3 +1,6 @@
+## Versions finales
+**2.0.0** : Force le mode portrait + quelques corrections
+
 ## Versions β (bêta)
 **2.β2** : Ne fonctionne plus en arrière-plan + langue espagnole + mode nuit
 

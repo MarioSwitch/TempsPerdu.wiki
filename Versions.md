@@ -1,4 +1,10 @@
 ## Versions finales
+**2.1.0** : Mise en place des services Google Play (succès et classement en ligne)
+
+↑ ― _Versions incluant les services Google Play (publiées uniquement sur cette plateforme)_ ― ↑
+***
+↓ ― _Versions n'incluant pas les services Google Play (publiées sur GitHub)_ ― ↓
+
 **2.0.0** : Force le mode portrait + quelques corrections
 
 ## Versions β (bêta)

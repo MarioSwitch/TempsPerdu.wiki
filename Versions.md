@@ -1,4 +1,6 @@
 ## Versions finales
+**2.1.1** : Corrections de bugs, amélioration du code et application moins gourmande en données internet
+
 **2.1.0** : Mise en place des services Google Play (succès et classement en ligne)
 
 ↑ ― _Versions incluant les services Google Play (publiées uniquement sur cette plateforme)_ ― ↑

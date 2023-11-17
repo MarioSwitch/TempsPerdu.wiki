@@ -1,14 +1,15 @@
 ## Versions finales
+### N'incluant plus Google Play
+**2.3.0** : Suppression de toutes les composantes Google Play (suite à des problèmes et à une non-utilisation du service), correction de #3
+
+### Incluant Google Play
 **2.2.0** : Nouvelle présentation de l'avancement, suppression de la langue espagnole, nettoyage de code
 
 **2.1.1** : Corrections de bugs, amélioration du code et application moins gourmande en données internet
 
 **2.1.0** : Mise en place des services Google Play (succès et classement en ligne)
 
-↑ ― _Versions incluant les services Google Play (publiées uniquement sur cette plateforme)_ ― ↑
-***
-↓ ― _Versions n'incluant pas les services Google Play (publiées sur GitHub)_ ― ↓
-
+### N'incluant pas encore Google Play
 **2.0.0** : Force le mode portrait + quelques corrections
 
 ## Versions β (bêta)

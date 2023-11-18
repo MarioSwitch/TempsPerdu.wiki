@@ -5,6 +5,8 @@
 ### Incluant Google Play
 **2.2.0** : Nouvelle présentation de l'avancement, suppression de la langue espagnole, nettoyage de code
 
+**2.1.2** : Correction d'un bug causant un plantage si d'anciennes données de sauvegarde étaient présentes
+
 **2.1.1** : Corrections de bugs, amélioration du code et application moins gourmande en données internet
 
 **2.1.0** : Mise en place des services Google Play (succès et classement en ligne)

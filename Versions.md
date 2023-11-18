@@ -1,6 +1,6 @@
 ## Versions finales
 ### N'incluant plus Google Play
-**2.3.0** : Suppression de toutes les composantes Google Play (suite à des problèmes et à une non-utilisation du service), correction de #3
+**2.3.0** : Ajout du _clicker_ (nombre de clics + paliers), suppression de toutes les composantes Google Play (suite à des problèmes et à une non-utilisation du service), correction de #3
 
 ### Incluant Google Play
 **2.2.0** : Nouvelle présentation de l'avancement, suppression de la langue espagnole, nettoyage de code

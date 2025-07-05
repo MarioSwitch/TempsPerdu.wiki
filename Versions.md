@@ -1,5 +1,7 @@
 ## Versions finales
 ### N'incluant plus Google Play
+**2.3.2** : Mise à jour des composants pour le support d'Android 16, changement de l'icône de l'application
+
 **2.3.1** : Mise à jour des composants pour le support d'Android 15
 
 **2.3.0** : Ajout du _clicker_ (nombre de clics + paliers), suppression de toutes les composantes Google Play (suite à des problèmes et à une non-utilisation du service), correction de #3
